@@ -1160,5 +1160,17 @@
             "new"
         ],
         "description": "collection of interactive strange attractors"
+    },
+    {
+        "name": "Eat the Earth Guide",
+        "url": "https://www.eattheearthguide.fyi/",
+        "category": "Games",
+        "tags": [
+            "game-companion",
+            "calorie-calculator",
+            "checklist",
+            "bilingual"
+        ],
+        "description": "Independent English/Chinese Eat the Earth companion with a free 15-utensil calorie calculator and 20-flavor browser-local checklist."
     }
 ]
